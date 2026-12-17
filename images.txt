@@ -9,4 +9,3 @@
 #idootop/mi-gpt
 ollama/ollama:latest
 ghcr.io/open-webui/open-webui:main
-#ghcr.io/666ghj/mirofish:latest
